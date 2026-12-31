@@ -1,6 +1,6 @@
-title: Alejandro Jimenez-Sanchez, PhD
+title: Alejandro Jiménez-Sánchez, PhD
 subtitle: Principal Data Scientist — Immunotherapy Platform, James P. Allison Institute (MD Anderson)
-description: Viewing metastasis as a system. Computational immunotherapy, single-cell + spatial + genomics.
+description: Building computational intelligence to understand cancer.
 url: https://alejandro-jimenezsanchez.github.io
 
 
@@ -15,7 +15,7 @@ plugins:
 # SEO metadata
 seo:
 type: Person
-name: Alejandro Jimenez-Sanchez
+name: Alejandro Jiménez-Sánchez
 same_as:
 - https://www.linkedin.com/in/
 - https://twitter.com/

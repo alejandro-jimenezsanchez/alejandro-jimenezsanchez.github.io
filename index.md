@@ -3,11 +3,11 @@ layout: default
 ---
 
 
-# Alejandro Jimenez, PhD
+# Alejandro Jiménez-Sánchez, PhD
 **Principal Data Scientist | Immunotherapy Platform, James P. Allison Institute | MD Anderson Cancer Center**
 
 
-I lead the Data Science team at the Allison Institute, where we integrate computation, biology, and translation to understand how cancer evolves — and how the immune system responds.
+I lead the Data Science Group within the Immunotherapy Platform at the James P. Allison Institute, MD Anderson Cancer Center. My research integrates computational biology, spatial multi-omics, single-cell genomics and artificial intelligence to understand tumor–immune ecosystems and advance cancer immunotherapy.
 
 
 ## Research Vision {#research-vision}
