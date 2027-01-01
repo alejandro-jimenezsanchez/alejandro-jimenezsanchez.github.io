@@ -12,14 +12,23 @@ plugins:
 - jekyll-sitemap
 
 
-# SEO metadata
-seo:
-type: Person
-name: Alejandro Jiménez-Sánchez
-same_as:
-- https://www.linkedin.com/in/
-- https://twitter.com/
-- https://github.com/alejandro-jimenezsanchez
+# Profile metadata read by jekyll-seo-tag.
+# Homepage JSON-LD name and sameAs come from `social`.
+# `seo.type` is page data; this default sets the homepage entity to Person.
+social:
+  name: Alejandro Jiménez-Sánchez
+  links:
+    - "https://scholar.google.com/citations?user=XQe-p3QAAAAJ&hl=en"
+    - https://github.com/alejandro-jimenezsanchez
+    - https://www.linkedin.com/in/alejandro-jimenez-sanchez-58b02570
+    - https://orcid.org/0000-0003-1879-7057
+
+defaults:
+  - scope:
+      path: "index.md"
+    values:
+      seo:
+        type: Person
 
 
 # Navigation (appears in header)

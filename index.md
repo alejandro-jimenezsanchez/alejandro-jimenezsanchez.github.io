@@ -49,11 +49,14 @@ Selected:
 
 
 ## Connect {#connect}
-- **GitHub:** [github.com/alejandro-jimenezsanchez](https://github.com/alejandro-jimenezsanchez)
-- **LinkedIn:** [linkedin.com/in/…](#)
-- **X/Twitter:** [x.com/…](#)
-- **MD Anderson profile:** (add link)
-- **Email:** (your MDA email)
+For scientific collaborations, research opportunities and professional inquiries.
+
+- [Google Scholar](https://scholar.google.com/citations?user=XQe-p3QAAAAJ&hl=en)
+- [GitHub](https://github.com/alejandro-jimenezsanchez)
+- [LinkedIn](https://www.linkedin.com/in/alejandro-jimenez-sanchez-58b02570)
+- [ORCID](https://orcid.org/0000-0003-1879-7057)
+- [MD Anderson — Immunotherapy Platform](https://www.mdanderson.org/research/departments-labs-institutes/institutes/allison-institute/immunotherapy-platform.html)
+- [Email](mailto:AJimenez14@mdanderson.org)
 
 
 ---
