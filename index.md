@@ -31,7 +31,7 @@ The Data Science group at the Allison Institute builds computational foundations
 
 ## Recent Work {#recent-work}
 - **Archetype Analysis of Metastatic Tumors** → [GitHub Repo](#)
-- **PICASSO Phylogeny** (*Cancer Research*, 2025) → [Publication](#)
+- **PICASSO Phylogeny** (*Cancer Research*, 2026) → [Publication](https://doi.org/10.1158/0008-5472.CAN-25-1117)
 - **ConsensusTME** → [GitHub](#) · [Paper](#)
 
 
@@ -39,13 +39,12 @@ The Data Science group at the Allison Institute builds computational foundations
 
 
 ## Publications {#publications}
-Selected:
-- *Cell* — Tumor–immune microenvironment heterogeneity in ovarian cancer.
-- *Nature Genetics* — Neo-adjuvant chemotherapy increases immune activation in metastatic ovarian cancer.
-- *Cancer Research* — ConsensusTME and PICASSO (computational framework & phylogeny).
+- **Jiménez-Sánchez et al. (2026).** [Transcriptomic Plasticity Is a Hallmark of Metastatic Pancreatic Cancer](https://doi.org/10.1158/0008-5472.CAN-25-1117). *Cancer Research*, 86(7), 1769–1796.
+- **Jiménez-Sánchez et al. (2020).** [Unraveling tumor–immune heterogeneity in advanced ovarian cancer uncovers immunogenic effect of chemotherapy](https://doi.org/10.1038/s41588-020-0630-5). *Nature Genetics*, 52, 582–593.
+- **Jiménez-Sánchez, Cast & Miller (2019).** [Comprehensive Benchmarking and Integration of Tumor Microenvironment Cell Estimation Methods](https://doi.org/10.1158/0008-5472.CAN-18-3560). *Cancer Research*, 79(24), 6238–6246.
+- **Jiménez-Sánchez et al. (2017).** [Heterogeneous Tumor-Immune Microenvironments among Differentially Growing Metastases in an Ovarian Cancer Patient](https://doi.org/10.1016/j.cell.2017.07.025). *Cell*, 170(5), 927–938.e20.
 
-
-> Replace with canonical citations and links (DOI / PubMed / journal pages) once you’re ready.
+[View full publication record on Google Scholar](https://scholar.google.com/citations?user=XQe-p3QAAAAJ&hl=en)
 
 
 ## Connect {#connect}
